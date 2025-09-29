@@ -23,7 +23,6 @@ public class Cavallo extends Thread {
         try {
             System.out.println("Il cavallo " + numeroCavallo + " sta correndo...");
             Thread.sleep(durataCorsa);
-            System.out.println("Il cavallo " + numeroCavallo + " ha finito la corsa in " + durataCorsa + " ms.");
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
         }
